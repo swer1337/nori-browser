@@ -1,0 +1,51 @@
+appId: com.nori.browser
+productName: Nori
+copyright: Copyright © 2026 Nori Contributors
+asar: true
+
+directories:
+  buildResources: build
+  output: dist
+
+files:
+  - out/**/*
+  - build/icon.png
+  - package.json
+  - "!src/**"
+
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Nori
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  artifactName: "Nori-Setup-${version}.exe"
+
+portable:
+  artifactName: "Nori-Portable-${version}.exe"
+
+mac:
+  category: public.app-category.productivity
+  icon: build/icon.png
+  target:
+    - dmg
+    - zip
+
+linux:
+  category: Network;WebBrowser
+  icon: build/icon.png
+  target:
+    - AppImage
+    - deb

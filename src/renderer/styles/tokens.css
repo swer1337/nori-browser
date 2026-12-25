@@ -1,0 +1,86 @@
+:root {
+  /* M3 Fallback colors (Nori Light) until ThemeProvider hydrates */
+  --md-sys-color-primary: #3b694a;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #bdefc9;
+  --md-sys-color-on-primary-container: #00210e;
+  --md-sys-color-secondary: #516353;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #d3e8d4;
+  --md-sys-color-on-secondary-container: #0e1f13;
+  --md-sys-color-tertiary: #39656f;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #bdeaf6;
+  --md-sys-color-on-tertiary-container: #001f26;
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+  --md-sys-color-background: #f7fbf5;
+  --md-sys-color-on-background: #181d19;
+  --md-sys-color-surface: #f7fbf5;
+  --md-sys-color-on-surface: #181d19;
+  --md-sys-color-surface-variant: #dde5dc;
+  --md-sys-color-on-surface-variant: #414942;
+  --md-sys-color-surface-dim: #d8dbd6;
+  --md-sys-color-surface-bright: #f7fbf5;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f1f5ef;
+  --md-sys-color-surface-container: #ebefe9;
+  --md-sys-color-surface-container-high: #e6eae4;
+  --md-sys-color-surface-container-highest: #e0e4de;
+  --md-sys-color-outline: #717972;
+  --md-sys-color-outline-variant: #c1c9c0;
+  --md-sys-color-inverse-surface: #2d322d;
+  --md-sys-color-inverse-on-surface: #eef2ec;
+  --md-sys-color-inverse-primary: #a1d3ae;
+  --md-sys-color-shadow: #000000;
+  --md-sys-color-scrim: #000000;
+
+  /* M3 State layers */
+  --md-sys-state-hover-opacity: 0.08;
+  --md-sys-state-focus-opacity: 0.12;
+  --md-sys-state-pressed-opacity: 0.12;
+  --md-state-hover: color-mix(in srgb, var(--md-sys-color-on-surface) 8%, transparent);
+  --md-state-pressed: color-mix(in srgb, var(--md-sys-color-on-surface) 12%, transparent);
+  --md-state-primary-hover: color-mix(in srgb, var(--md-sys-color-primary) 10%, transparent);
+
+  /* M3 Shape tokens */
+  --md-sys-shape-xs: 4px;
+  --md-sys-shape-sm: 8px;
+  --md-sys-shape-md: 12px;
+  --md-sys-shape-lg: 16px;
+  --md-sys-shape-xl: 24px;
+  --md-sys-shape-full: 9999px;
+
+  /* M3 Motion tokens */
+  --md-sys-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-duration-short: 140ms;
+  --md-sys-motion-duration-medium: 220ms;
+  --md-sys-motion-duration-long: 320ms;
+
+  /* M3 Tonal shadows (soft & restrained) */
+  --md-sys-elevation-1: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.05);
+  --md-sys-elevation-2: 0 4px 12px rgba(0, 0, 0, 0.12), 0 1px 4px rgba(0, 0, 0, 0.06);
+
+  /* Density variables (comfortable default) */
+  --nori-tabstrip-height: 40px;
+  --nori-toolbar-height: 48px;
+  --nori-omnibox-height: 36px;
+  --nori-tab-height: 32px;
+  --nori-icon-btn-size: 32px;
+}
+
+:root[data-density='compact'] {
+  --nori-tabstrip-height: 34px;
+  --nori-toolbar-height: 40px;
+  --nori-omnibox-height: 30px;
+  --nori-tab-height: 28px;
+  --nori-icon-btn-size: 28px;
+}
+
+:root[data-theme='dark'] {
+  --md-sys-elevation-1: 0 1px 3px rgba(0, 0, 0, 0.35), 0 1px 2px rgba(0, 0, 0, 0.25);
+  --md-sys-elevation-2: 0 6px 20px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.3);
+}

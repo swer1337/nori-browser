@@ -1,0 +1,30 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/material-symbols-rounded';
+
+:root {
+  --md-ref-typeface-plain: 'Inter Variable', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --md-ref-typeface-mono: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.material-symbols-rounded {
+  font-family: 'Material Symbols Rounded Variable', 'Material Symbols Rounded';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}

@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+notes/
+*.log
+.DS_Store
+Thumbs.db
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties

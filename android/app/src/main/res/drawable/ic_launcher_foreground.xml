@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:translateX="256"
+        android:translateY="256"
+        android:scaleX="0.72"
+        android:scaleY="0.72">
+        <group
+            android:translateX="-256"
+            android:translateY="-252">
+            <clip-path
+                android:pathData="M 256,114 C 286,114 314,148 344,196 C 376,248 408,300 406,338 C 404,374 376,390 328,390 L 184,390 C 136,390 108,374 106,338 C 104,300 136,248 168,196 C 198,148 226,114 256,114 Z" />
+            <!-- Plump minimalist off-white onigiri rice ball -->
+            <path
+                android:fillColor="#F5F8F4"
+                android:pathData="M 256,114 C 286,114 314,148 344,196 C 376,248 408,300 406,338 C 404,374 376,390 328,390 L 184,390 C 136,390 108,374 106,338 C 104,300 136,248 168,196 C 198,148 226,114 256,114 Z" />
+            <!-- Tall dark-nori wrap strip -->
+            <path
+                android:fillColor="#1E3526"
+                android:pathData="M 195,236 L 317,236 Q 339,236 339,258 L 339,406 L 173,406 L 173,258 Q 173,236 195,236 Z" />
+        </group>
+    </group>
+</vector>
