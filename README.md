@@ -11,14 +11,15 @@
 
 ## Скачать
 
-Готовые сборки для **Windows (x64)** доступны в разделе [**Releases**](https://github.com/swer1337/nori-browser/releases/latest):
+Готовые сборки для **Windows (x64)** и **Android** доступны в разделе [**Releases**](https://github.com/swer1337/nori-browser/releases/latest):
 
-| Файл | Описание |
-| --- | --- |
-| `Nori-Setup-0.1.0.exe` | Установщик Windows (NSIS, с выбором папки и ярлыками) |
-| `Nori-Portable-0.1.0.exe` | Портативная версия без установки |
+| Файл | Платформа | Описание |
+| --- | --- | --- |
+| `Nori-Setup-0.1.0.exe` | Windows (x64) | Установщик (NSIS, с выбором папки и ярлыками) |
+| `Nori-Portable-0.1.0.exe` | Windows (x64) | Портативная версия без установки |
+| `Nori-Android-0.1.0-debug.apk` | Android 8.0+ | Debug APK (`arm64-v8a`, `x86_64`, Mozilla GeckoView) |
 
-> Сборки для macOS (`.dmg` / `.zip`), Linux (`.AppImage` / `.deb`) и Android (`.apk`) можно собрать из исходников — см. раздел [Сборка из исходников](#сборка-из-исходников).
+> Сборки для macOS (`.dmg` / `.zip`) и Linux (`.AppImage` / `.deb`) можно собрать из исходников — см. раздел [Сборка из исходников](#сборка-из-исходников).
 
 ---
 
